@@ -4,9 +4,13 @@
 
 Веб-макет собран на **React 19.3.1 и Ant Design 6.7.4**. Внешняя сеть при открытии готового HTML не нужна.
 
+**[Открыть вариант A онлайн](https://kuratnika-sys.github.io/nanohire-candidate-card-a/)**
+
 ![Вариант A с неизвестными требованиями](docs/preview.png)
 
 ## Открыть макет
+
+Без скачивания: **https://kuratnika-sys.github.io/nanohire-candidate-card-a/**.
 
 Скачайте репозиторий и откройте `index.html` в современном браузере. Установка зависимостей для просмотра не требуется.
 
