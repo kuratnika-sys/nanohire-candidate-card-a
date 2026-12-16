@@ -1,0 +1,17 @@
+{
+  "name": "nanohire-candidate-card-a",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.mjs"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@ant-design/icons": "6.3.4",
+    "antd": "6.7.4",
+    "esbuild": "0.28.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
